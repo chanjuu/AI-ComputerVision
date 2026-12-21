@@ -170,6 +170,7 @@ git push
 ### Before
 
 > 의료영상데이터 분석 프로그램 제작
+> 목표2
 
 ### During
 
